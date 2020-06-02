@@ -4,6 +4,8 @@ Must haves
 ---
 1. Blogs
 2. Links to WoW toons/profile
+3. Cool photos
+4. Design
 
 Nice to haves
 ---
